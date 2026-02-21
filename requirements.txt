@@ -1,0 +1,6 @@
+telethon
+groq
+speechrecognition
+pydub
+pillow
+python-dotenv
